@@ -1,0 +1,7 @@
+com\school\repository\TeacherRepository.class
+com\school\entity\Student.class
+com\school\controller\StudentController.class
+com\school\entity\Teacher.class
+com\school\SchoolAppApplication.class
+com\school\repository\StudentRepository.class
+com\school\controller\TeacherController.class
